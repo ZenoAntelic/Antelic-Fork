@@ -110,8 +110,8 @@
 		"Abyss" = SKIN_COLOR_ABYSS,
 		"Teal" = SKIN_COLOR_TEAL,
 		"Hadal" = SKIN_COLOR_HADAL,
-		"Bone" = SKIN_COLOR_BONE
-		"Stone" = SKIN_COLOR_STONE
+		"Bone" = SKIN_COLOR_BONE,
+		"Stone" = SKIN_COLOR_STONE,
 	)
 
 /datum/species/goblinp/get_skin_list_tooltip() // tooltip to let people know the skin colors at a glance
