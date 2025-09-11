@@ -113,6 +113,7 @@
 		"Bone" = SKIN_COLOR_BONE
 		"Stone" = SKIN_COLOR_STONE
 	)
+
 /datum/species/goblinp/get_skin_list_tooltip() // tooltip to let people know the skin colors at a glance
 	return list(
 		"Ochre <span style='border: 1px solid #161616; background-color: #968127;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <b>968127</b>" = SKIN_COLOR_OCHRE,
