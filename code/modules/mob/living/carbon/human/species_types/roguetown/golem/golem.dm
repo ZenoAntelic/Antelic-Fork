@@ -113,29 +113,30 @@
 		"Rust" = GOLEM_RUST,
 		"Obsidian" = GOLEM_OBSIDIAN,
 		"Lapis" = GOLEM_LAPIS,
-		"Basalt" = GOLEM_BASALT
+		"Basalt" = GOLEM_BASALT,
 	)
 /datum/species/golem/metal/get_skin_list_tooltip() // tooltip to let people know the skin colors at a glance
 	return list(
-		"Brass <span style='border: 1px solid #161616; background-color: #dfbd6c;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <b>dfbd6c</b>" = GOLEM_BRASS,
-		"Iron <span style='border: 1px solid #161616; background-color: #525352;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <b>525352</b>" = GOLEM_IRON,
-		"Steel <span style='border: 1px solid #161616; background-color: #babbb9;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <b>babbb9</b>" = GOLEM_STEEL,
-		"Bronze <span style='border: 1px solid #161616; background-color: #e2a670;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <b>e2a670</b>" = GOLEM_BRONZE,
-		"Toper <span style='border: 1px solid #161616; background-color: #fffb9e;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <b>fffb9e</b>" = GOLEM_TOPER,
-		"Coal <span style='border: 1px solid #161616; background-color: #1f1f1f;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <b>1f1f1f</b>" = GOLEM_COAL,
-		"Cobalt <span style='border: 1px solid #161616; background-color: #323666;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <b>323666</b>" = GOLEM_COBALT,
-		"Granite <span style='border: 1px solid #161616; background-color: #ff8f8f;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <b>ff8f8f</b>" = GOLEM_GRANITE,
-		"Jade <span style='border: 1px solid #161616; background-color: #517051;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <b>517051</b>" = GOLEM_JADE,
-		"Amythortz <span style='border: 1px solid #161616; background-color: #3a0b3d;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <b>3a0b3d</b>" = GOLEM_AMETHYST,
-		"Silver <span style='border: 1px solid #161616; background-color: #94B9C0;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <b>94B9C0</b>" = GOLEM_SILVER,
-		"Coral <span style='border: 1px solid #161616; background-color: #ff96d6;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <b>ff96d6</b>" = GOLEM_CORAL,
-		"Gold <span style='border: 1px solid #161616; background-color: #d4af37;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <b>d4af37</b>" = GOLEM_GOLD,
-		"Copper <span style='border: 1px solid #161616; background-color: #b87333;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <b>b87333</b>" = GOLEM_COPPER,
-		"Rust <span style='border: 1px solid #161616; background-color: #B71F1F;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <b>B71F1F</b>" = GOLEM_RUST,
-		"Obsidian <span style='border: 1px solid #161616; background-color: #19132a;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <b>19132a</b>" = GOLEM_OBSIDIAN,
-		"Lapis <span style='border: 1px solid #161616; background-color: #26619C;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <b>26619C</b>" = GOLEM_LAPIS,
-		"Basalt <span style='border: 1px solid #161616; background-color: #474a4c;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <b>474a4c</b>" = GOLEM_BASALT,
+		"<span style='display:inline-block;width:50%;text-align:center;'>Brass</span><span style='display:inline-block;width:50%;text-align:center;'><span style='display:inline-block;text-align:center;'><span style='border:1px solid #161616; background-color:#dfbd6c;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <b>dfbd6c</b></span></span>" = GOLEM_BRASS,
+		"<span style='display:inline-block;width:50%;text-align:center;'>Iron</span><span style='display:inline-block;width:50%;text-align:center;'><span style='display:inline-block;text-align:center;'><span style='border:1px solid #161616; background-color:#525352;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <b>525352</b></span></span>" = GOLEM_IRON,
+		"<span style='display:inline-block;width:50%;text-align:center;'>Steel</span><span style='display:inline-block;width:50%;text-align:center;'><span style='display:inline-block;text-align:center;'><span style='border:1px solid #161616; background-color:#babbb9;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <b>babbb9</b></span></span>" = GOLEM_STEEL,
+		"<span style='display:inline-block;width:50%;text-align:center;'>Bronze</span><span style='display:inline-block;width:50%;text-align:center;'><span style='display:inline-block;text-align:center;'><span style='border:1px solid #161616; background-color:#e2a670;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <b>e2a670</b></span></span>" = GOLEM_BRONZE,
+		"<span style='display:inline-block;width:50%;text-align:center;'>Toper</span><span style='display:inline-block;width:50%;text-align:center;'><span style='display:inline-block;text-align:center;'><span style='border:1px solid #161616; background-color:#fffb9e;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <b>fffb9e</b></span></span>" = GOLEM_TOPER,
+		"<span style='display:inline-block;width:50%;text-align:center;'>Coal</span><span style='display:inline-block;width:50%;text-align:center;'><span style='display:inline-block;text-align:center;'><span style='border:1px solid #161616; background-color:#1f1f1f;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <b>1f1f1f</b></span></span>" = GOLEM_COAL,
+		"<span style='display:inline-block;width:50%;text-align:center;'>Cobalt</span><span style='display:inline-block;width:50%;text-align:center;'><span style='display:inline-block;text-align:center;'><span style='border:1px solid #161616; background-color:#323666;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <b>323666</b></span></span>" = GOLEM_COBALT,
+		"<span style='display:inline-block;width:50%;text-align:center;'>Granite</span><span style='display:inline-block;width:50%;text-align:center;'><span style='display:inline-block;text-align:center;'><span style='border:1px solid #161616; background-color:#ff8f8f;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <b>ff8f8f</b></span></span>" = GOLEM_GRANITE,
+		"<span style='display:inline-block;width:50%;text-align:center;'>Jade</span><span style='display:inline-block;width:50%;text-align:center;'><span style='display:inline-block;text-align:center;'><span style='border:1px solid #161616; background-color:#517051;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <b>517051</b></span></span>" = GOLEM_JADE,
+		"<span style='display:inline-block;width:50%;text-align:center;'>Amythortz</span><span style='display:inline-block;width:50%;text-align:center;'><span style='display:inline-block;text-align:center;'><span style='border:1px solid #161616; background-color:#3a0b3d;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <b>3a0b3d</b></span></span>" = GOLEM_AMETHYST,
+		"<span style='display:inline-block;width:50%;text-align:center;'>Silver</span><span style='display:inline-block;width:50%;text-align:center;'><span style='display:inline-block;text-align:center;'><span style='border:1px solid #161616; background-color:#94b9c0;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <b>94b9c0</b></span></span>" = GOLEM_SILVER,
+		"<span style='display:inline-block;width:50%;text-align:center;'>Coral</span><span style='display:inline-block;width:50%;text-align:center;'><span style='display:inline-block;text-align:center;'><span style='border:1px solid #161616; background-color:#ff96d6;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <b>ff96d6</b></span></span>" = GOLEM_CORAL,
+		"<span style='display:inline-block;width:50%;text-align:center;'>Gold</span><span style='display:inline-block;width:50%;text-align:center;'><span style='display:inline-block;text-align:center;'><span style='border:1px solid #161616; background-color:#d4af37;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <b>d4af37</b></span></span>" = GOLEM_GOLD,
+		"<span style='display:inline-block;width:50%;text-align:center;'>Copper</span><span style='display:inline-block;width:50%;text-align:center;'><span style='display:inline-block;text-align:center;'><span style='border:1px solid #161616; background-color:#b87333;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <b>b87333</b></span></span>" = GOLEM_COPPER,
+		"<span style='display:inline-block;width:50%;text-align:center;'>Rust</span><span style='display:inline-block;width:50%;text-align:center;'><span style='display:inline-block;text-align:center;'><span style='border:1px solid #161616; background-color:#b71f1f;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <b>b71f1f</b></span></span>" = GOLEM_RUST,
+		"<span style='display:inline-block;width:50%;text-align:center;'>Obsidian</span><span style='display:inline-block;width:50%;text-align:center;'><span style='display:inline-block;text-align:center;'><span style='border:1px solid #161616; background-color:#19132a;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <b>19132a</b></span></span>" = GOLEM_OBSIDIAN,
+		"<span style='display:inline-block;width:50%;text-align:center;'>Lapis</span><span style='display:inline-block;width:50%;text-align:center;'><span style='display:inline-block;text-align:center;'><span style='border:1px solid #161616; background-color:#26619c;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <b>26619c</b></span></span>" = GOLEM_LAPIS,
+		"<span style='display:inline-block;width:50%;text-align:center;'>Basalt</span><span style='display:inline-block;width:50%;text-align:center;'><span style='display:inline-block;text-align:center;'><span style='border:1px solid #161616; background-color:#474a4c;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <b>474a4c</b></span></span>" = GOLEM_BASALT,
 	)
+
 /datum/species/golem/metal/get_hairc_list()
 	return sortList(list(
 
