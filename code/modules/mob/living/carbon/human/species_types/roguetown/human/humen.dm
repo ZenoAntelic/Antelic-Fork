@@ -90,23 +90,25 @@
 		"Shalvistine" = SKIN_COLOR_SHALVISTINE,
 		"Lalvestine" = SKIN_COLOR_LALVESTINE,
 		"Ebon" = SKIN_COLOR_EBON,
-		"Kazengun" = SKIN_COLOR_KAZENGUN
+		"Kazengun" = SKIN_COLOR_KAZENGUN,
+		"Naledi" = SKIN_COLOR_NALEDI_LIGHT,
 	)
 
 /datum/species/human/northern/get_skin_list_tooltip() // tooltip to let people know the skin colors at a glance
 	return list(
-		"Grenzelhoft <span style='border: 1px solid #161616; background-color: #fff0e9;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <b>fff0e9</b>" = SKIN_COLOR_GRENZELHOFT,
-		"Hammerhold <span style='border: 1px solid #161616; background-color: #ffe0d1;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <b>ffe0d1</b>" = SKIN_COLOR_HAMMERHOLD,
-		"Avar <span style='border: 1px solid #161616; background-color: #fcccb3;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <b>fcccb3</b>" = SKIN_COLOR_AVAR,
-		"Scarlet Reach <span style='border: 1px solid #161616; background-color: #edc6b3;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <b>edc6b3</b>" = SKIN_COLOR_ROCKHILL,
-		"Otava <span style='border: 1px solid #161616; background-color: #e2b9a3;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <b>e2b9a3</b>" = SKIN_COLOR_OTAVA,
-		"Etrusca <span style='border: 1px solid #161616; background-color: #d9a284;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <b>d9a284</b>" = SKIN_COLOR_ETRUSCA,
-		"Gronn <span style='border: 1px solid #161616; background-color: #c9a893;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <b>c9a893</b>" = SKIN_COLOR_GRONN,
-		"Giza <span style='border: 1px solid #161616; background-color: #ba9882;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <b>ba9882</b>" = SKIN_COLOR_GIZA,
-		"Shalvistine <span style='border: 1px solid #161616; background-color: #ac8369;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <b>ac8369</b>" = SKIN_COLOR_SHALVISTINE,
-		"Lalvestine <span style='border: 1px solid #161616; background-color: #9c6f52;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <b>9c6f52</b>" = SKIN_COLOR_LALVESTINE,
-		"Ebon <span style='border: 1px solid #161616; background-color: #4e3729;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <b>4e3729</b>" = SKIN_COLOR_EBON,
-		"Kazengun <span style='border: 1px solid #161616; background-color: #dbcca9;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <b>dbcca9</b>" = SKIN_COLOR_KAZENGUN,
+		"<span style='display:inline-block;width:50%;text-align:center;'>Grenzelhoft</span><span style='display:inline-block;width:50%;text-align:center;'><span style='display:inline-block;text-align:center;'><span style='border:1px solid #161616; background-color:#fff0e9;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <b>fff0e9</b></span></span>" = SKIN_COLOR_GRENZELHOFT,
+		"<span style='display:inline-block;width:50%;text-align:center;'>Hammerhold</span><span style='display:inline-block;width:50%;text-align:center;'><span style='display:inline-block;text-align:center;'><span style='border:1px solid #161616; background-color:#ffe0d1;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <b>ffe0d1</b></span></span>" = SKIN_COLOR_HAMMERHOLD,
+		"<span style='display:inline-block;width:50%;text-align:center;'>Avar</span><span style='display:inline-block;width:50%;text-align:center;'><span style='display:inline-block;text-align:center;'><span style='border:1px solid #161616; background-color:#fcccb3;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <b>fcccb3</b></span></span>" = SKIN_COLOR_AVAR,
+		"<span style='display:inline-block;width:50%;text-align:center;'>Scarlet Reach</span><span style='display:inline-block;width:50%;text-align:center;'><span style='display:inline-block;text-align:center;'><span style='border:1px solid #161616; background-color:#edc6b3;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <b>edc6b3</b></span></span>" = SKIN_COLOR_ROCKHILL,
+		"<span style='display:inline-block;width:50%;text-align:center;'>Otava</span><span style='display:inline-block;width:50%;text-align:center;'><span style='display:inline-block;text-align:center;'><span style='border:1px solid #161616; background-color:#e2b9a3;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <b>e2b9a3</b></span></span>" = SKIN_COLOR_OTAVA,
+		"<span style='display:inline-block;width:50%;text-align:center;'>Etrusca</span><span style='display:inline-block;width:50%;text-align:center;'><span style='display:inline-block;text-align:center;'><span style='border:1px solid #161616; background-color:#d9a284;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <b>d9a284</b></span></span>" = SKIN_COLOR_ETRUSCA,
+		"<span style='display:inline-block;width:50%;text-align:center;'>Gronn</span><span style='display:inline-block;width:50%;text-align:center;'><span style='display:inline-block;text-align:center;'><span style='border:1px solid #161616; background-color:#c9a893;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <b>c9a893</b></span></span>" = SKIN_COLOR_GRONN,
+		"<span style='display:inline-block;width:50%;text-align:center;'>Giza</span><span style='display:inline-block;width:50%;text-align:center;'><span style='display:inline-block;text-align:center;'><span style='border:1px solid #161616; background-color:#ba9882;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <b>ba9882</b></span></span>" = SKIN_COLOR_GIZA,
+		"<span style='display:inline-block;width:50%;text-align:center;'>Shalvistine</span><span style='display:inline-block;width:50%;text-align:center;'><span style='display:inline-block;text-align:center;'><span style='border:1px solid #161616; background-color:#ac8369;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <b>ac8369</b></span></span>" = SKIN_COLOR_SHALVISTINE,
+		"<span style='display:inline-block;width:50%;text-align:center;'>Lalvestine</span><span style='display:inline-block;width:50%;text-align:center;'><span style='display:inline-block;text-align:center;'><span style='border:1px solid #161616; background-color:#9c6f52;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <b>9c6f52</b></span></span>" = SKIN_COLOR_LALVESTINE,
+		"<span style='display:inline-block;width:50%;text-align:center;'>Ebon</span><span style='display:inline-block;width:50%;text-align:center;'><span style='display:inline-block;text-align:center;'><span style='border:1px solid #161616; background-color:#4e3729;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <b>4e3729</b></span></span>" = SKIN_COLOR_EBON,
+		"<span style='display:inline-block;width:50%;text-align:center;'>Kazengun</span><span style='display:inline-block;width:50%;text-align:center;'><span style='display:inline-block;text-align:center;'><span style='border:1px solid #161616; background-color:#dbcca9;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <b>dbcca9</b></span></span>" = SKIN_COLOR_KAZENGUN,
+		"<span style='display:inline-block;width:50%;text-align:center;'>Naledi</span><span style='display:inline-block;width:50%;text-align:center;'><span style='display:inline-block;text-align:center;'><span style='border:1px solid #161616; background-color:#5d4c41;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <b>5d4c41</b></span></span>" = SKIN_COLOR_NALEDI_LIGHT,
 	)
 
 /datum/species/human/northern/get_hairc_list()
