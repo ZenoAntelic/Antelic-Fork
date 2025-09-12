@@ -92,10 +92,10 @@
 		"Sienna" = DOLL_SIENNA,
 	)
 
-/datum/species/golem/get_skin_list_tooltip() //tooltip to let people know the skin colors at a glance
+/datum/species/golem/porcelain/get_skin_list_tooltip() // tooltip to let people know the doll paint colors at a glance
 	return list(
-		"Porcelain <span style='border: 1px solid #161616; background-color: #ffffff;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <b>ffffff</b>" = DOLL_PORCELAIN,
-		"Sienna <span style='border: 1px solid #161616; background-color: #a0522d;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <b>a0522d</b>" = DOLL_SIENNA,
+		"<span style='display:inline-block;width:50%;text-align:center;'>Porcelain</span><span style='display:inline-block;width:50%;text-align:center;'><span style='display:inline-block;text-align:center;'><span style='border:1px solid #161616; background-color:#ffffff;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <b>ffffff</b></span></span>" = DOLL_PORCELAIN,
+		"<span style='display:inline-block;width:50%;text-align:center;'>Sienna</span><span style='display:inline-block;width:50%;text-align:center;'><span style='display:inline-block;text-align:center;'><span style='border:1px solid #161616; background-color:#a0522d;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <b>a0522d</b></span></span>" = DOLL_SIENNA,
 	)
 
 /datum/species/golem/porcelain/get_hairc_list()
