@@ -4,5 +4,3 @@ The wiki is currently being worked on at [here](https://azurepeak.miraheze.org/w
 
 ## Discord
 Come say hi on the [discord](https://discord.gg/4kTjVMCRTU), it is where the community is the most active.
-
-test
